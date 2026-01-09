@@ -1,0 +1,6 @@
+
+{
+  "name": "Economist Daily News Broadcaster",
+  "description": "An automated news broadcast system that fetches the latest The Economist articles, summarizes them into 10 key points, generates AI images, and performs text-to-speech narration.",
+  "requestFramePermissions": []
+}
